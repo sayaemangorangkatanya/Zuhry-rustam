@@ -438,7 +438,7 @@ h1 {
 
 .tools-logo-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.8rem;
   align-items: center;
 }
@@ -1220,7 +1220,7 @@ h1 {
   }
 
   .tools-logo-grid {
-    grid-template-columns: repeat(4, minmax(56px, 1fr));
+    grid-template-columns: repeat(6, minmax(48px, 1fr));
   }
 
   .project-gallery {
@@ -1316,7 +1316,7 @@ h1 {
   }
 
   .tools-logo-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .about-photo {
